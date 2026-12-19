@@ -702,3 +702,268 @@
     }
 
 }
+
+
+
+/* =====================================
+   REVHUB - VEHICLE COMPARISON
+===================================== */
+
+.compare-workspace {
+    margin-top: 35px;
+}
+
+.compare-selectors {
+    display: grid;
+    grid-template-columns: 1fr 65px 1fr;
+    align-items: center;
+    gap: 16px;
+}
+
+.compare-selector {
+    padding: 23px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.selector-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--accent);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 23px;
+}
+
+.selector-heading i {
+    width: 19px;
+}
+
+.compare-selector label {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-bottom: 9px;
+}
+
+.compare-selector select {
+    width: 100%;
+    padding: 14px;
+    color: var(--text);
+    background: #0e1013;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font: inherit;
+    font-size: 11px;
+    outline: none;
+}
+
+.compare-selector select:focus {
+    border-color: var(--accent);
+}
+
+.versus {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #633b30;
+    background: var(--accent-soft);
+    border-radius: 50%;
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.compare-actions {
+    display: flex;
+    gap: 12px;
+    margin: 23px 0 35px;
+}
+
+.compare-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 17px;
+    border: 1px solid var(--border-light);
+    border-radius: 5px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .8px;
+    cursor: pointer;
+}
+
+.compare-reset:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.comparison-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 20px;
+}
+
+.comparison-heading h2 {
+    font-family: var(--font-display);
+    font-size: 24px;
+}
+
+.comparison-status {
+    color: #68c88c;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.comparison-vehicles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.comparison-car {
+    padding: 15px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+
+.comparison-car img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    background: var(--surface-2);
+}
+
+.comparison-car h3 {
+    font-family: var(--font-display);
+    font-size: 17px;
+    margin-top: 15px;
+}
+
+.comparison-car p {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.comparison-table-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 17px;
+    border-bottom: 1px solid var(--border);
+    font-size: 10px;
+}
+
+.comparison-table th {
+    color: var(--accent);
+    background: var(--surface-2);
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.comparison-table td:first-child {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.comparison-table td:not(:first-child) {
+    font-weight: 600;
+}
+
+.comparison-table tr:last-child td {
+    border-bottom: none;
+}
+
+.comparison-table .winner {
+    color: #68c88c;
+}
+
+.comparison-verdict {
+    margin-top: 18px;
+    padding: 22px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.comparison-verdict strong {
+    color: var(--text);
+}
+
+@media(max-width:700px) {
+    .compare-selectors {
+        grid-template-columns: 1fr;
+    }
+
+    .versus {
+        margin: 0 auto;
+        width: 42px;
+        height: 42px;
+    }
+
+    .comparison-vehicles {
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media print {
+    .sidebar,
+    .topbar,
+    .page-intro,
+    .compare-selectors,
+    .compare-actions,
+    .footer,
+    .compare-reset {
+        display: none !important;
+    }
+
+    .main-content {
+        margin: 0;
+        padding: 20px;
+    }
+
+    .comparison-table-wrap,
+    .comparison-car,
+    .comparison-verdict {
+        border: 1px solid #ccc;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+}
