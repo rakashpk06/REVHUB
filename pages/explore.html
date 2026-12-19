@@ -1,0 +1,717 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Cars | REVHUB</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="../index.html" class="brand">
+            <div class="brand-symbol">R<span>.</span></div>
+            <div class="brand-name">
+                <strong>REVHUB</strong>
+                <small>DRIVEN BY PASSION</small>
+            </div>
+        </a>
+
+        <div class="nav-label">MAIN MENU</div>
+
+        <nav class="navigation">
+
+            <a href="../index.html" class="nav-item">
+                <i data-lucide="grid-2x2"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="explore.html" class="nav-item active">
+                <i data-lucide="car-front"></i>
+                <span>Explore Cars</span>
+                <span class="nav-indicator"></span>
+            </a>
+
+            <a href="compare.html" class="nav-item">
+                <i data-lucide="arrow-left-right"></i>
+                <span>Compare Vehicles</span>
+            </a>
+
+            <a href="garage.html" class="nav-item">
+                <i data-lucide="warehouse"></i>
+                <span>My Garage</span>
+            </a>
+
+        </nav>
+
+        <div class="nav-label performance-label">PERFORMANCE</div>
+
+        <nav class="navigation">
+
+            <a href="performance.html" class="nav-item">
+                <i data-lucide="gauge"></i>
+                <span>Performance Lab</span>
+            </a>
+
+            <a href="community.html" class="nav-item">
+                <i data-lucide="users"></i>
+                <span>Community</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+                <div class="upgrade-icon">
+                    <i data-lucide="zap"></i>
+                </div>
+                <h4>Built for enthusiasts.</h4>
+                <p>Your automotive world, redefined.</p>
+                <span>EXPLORE REVHUB <i data-lucide="arrow-up-right"></i></span>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">RP</div>
+
+                <div class="profile-info">
+                    <strong>REVHUB MEMBER</strong>
+                    <small>Automotive enthusiast</small>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="breadcrumb">
+                WORKSPACE <span>/</span> EXPLORE CARS
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM OPERATIONAL
+                </div>
+
+                <button class="notification-button" aria-label="Notifications">
+                    <i data-lucide="bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="topbar-date" id="currentDate"></div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE INTRO -->
+        <section class="explore-intro">
+
+            <div>
+                <div class="section-kicker">
+                    <span></span>
+                    THE WORLD OF AUTOMOTIVE
+                </div>
+
+                <h1>Discover your<br>
+                    <span>next obsession.</span>
+                </h1>
+
+                <p>
+                    Explore legendary machines, discover engineering
+                    excellence and find your next dream car.
+                </p>
+            </div>
+
+            <div class="explore-counter">
+                <strong id="resultsCount">06</strong>
+                <span>VEHICLES AVAILABLE</span>
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED BANNER -->
+        <section class="explore-banner">
+
+            <img
+                src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85"
+                alt="Premium performance automobile"
+            >
+
+            <div class="explore-banner-overlay"></div>
+
+            <div class="banner-content">
+                <span>BEYOND ORDINARY</span>
+                <h2>Machines that<br>make history.</h2>
+                <p>Discover the engineering behind iconic performance cars.</p>
+            </div>
+
+            <div class="banner-index">REVHUB / COLLECTION 001</div>
+
+        </section>
+
+
+        <!-- COLLECTION HEADER -->
+        <section class="catalogue-section">
+
+            <div class="catalogue-heading">
+
+                <div>
+                    <div class="section-kicker">CURATED COLLECTION</div>
+                    <h2>Explore the collection.</h2>
+                    <p>Find the machine that speaks your language.</p>
+                </div>
+
+                <div class="catalogue-label">
+                    <span></span> PERFORMANCE DATABASE
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTERS -->
+            <div class="filter-toolbar">
+
+                <div class="search-box">
+                    <i data-lucide="search"></i>
+
+                    <input
+                        type="text"
+                        id="carSearch"
+                        placeholder="Search manufacturer or model..."
+                        autocomplete="off"
+                    >
+
+                    <span>SEARCH</span>
+                </div>
+
+                <select id="brandFilter" aria-label="Filter by brand">
+                    <option value="all">All manufacturers</option>
+                    <option value="Mitsubishi">Mitsubishi</option>
+                    <option value="Subaru">Subaru</option>
+                    <option value="Nissan">Nissan</option>
+                    <option value="Toyota">Toyota</option>
+                    <option value="Honda">Honda</option>
+                </select>
+
+                <select id="driveFilter" aria-label="Filter by drivetrain">
+                    <option value="all">All drivetrains</option>
+                    <option value="AWD">AWD</option>
+                    <option value="RWD">RWD</option>
+                    <option value="FWD">FWD</option>
+                </select>
+
+                <select id="sortFilter" aria-label="Sort vehicles">
+                    <option value="featured">Featured</option>
+                    <option value="hp-high">Highest horsepower</option>
+                    <option value="hp-low">Lowest horsepower</option>
+                    <option value="year-new">Newest first</option>
+                    <option value="year-old">Oldest first</option>
+                </select>
+
+            </div>
+
+
+            <!-- CATEGORY TABS -->
+            <div class="category-tabs">
+
+                <button class="category-tab active" data-category="all">
+                    All vehicles
+                </button>
+
+                <button class="category-tab" data-category="JDM">
+                    JDM Legends
+                </button>
+
+                <button class="category-tab" data-category="Sports">
+                    Sports Cars
+                </button>
+
+                <button class="category-tab" data-category="Supercar">
+                    Supercars
+                </button>
+
+            </div>
+
+
+            <!-- VEHICLE GRID -->
+            <div class="vehicle-grid" id="vehicleGrid">
+
+                <!-- CAR 1 -->
+                <article class="vehicle-card"
+                    data-brand="Mitsubishi"
+                    data-category="JDM"
+                    data-drive="AWD"
+                    data-name="Mitsubishi Lancer Evolution IX MR"
+                    data-year="2006"
+                    data-hp="320"
+                    data-engine="4G63T">
+
+                    <div class="vehicle-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=900&q=85"
+                            alt="Mitsubishi performance car"
+                            loading="lazy"
+                        >
+
+                        <span class="vehicle-category">JDM LEGEND</span>
+
+                        <button class="favorite-button" aria-label="Add to favorites">
+                            <i data-lucide="heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="vehicle-details">
+
+                        <div class="vehicle-brand">MITSUBISHI</div>
+
+                        <h3>Lancer Evolution IX MR</h3>
+
+                        <p class="vehicle-subtitle">The rally-bred icon.</p>
+
+                        <div class="vehicle-specs">
+                            <span>2006</span>
+                            <span>4G63T</span>
+                            <span>AWD</span>
+                        </div>
+
+                        <div class="vehicle-card-footer">
+
+                            <div>
+                                <strong>320</strong>
+                                <span>HP</span>
+                            </div>
+
+                            <button class="details-button"
+                                data-vehicle="1">
+                                DETAILS <i data-lucide="arrow-up-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CAR 2 -->
+                <article class="vehicle-card"
+                    data-brand="Subaru"
+                    data-category="JDM"
+                    data-drive="AWD"
+                    data-name="Subaru WRX STI"
+                    data-year="2015"
+                    data-hp="305"
+                    data-engine="EJ25">
+
+                    <div class="vehicle-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1626668893632-6f3a4466d22f?auto=format&fit=crop&w=900&q=85"
+                            alt="Subaru performance car"
+                            loading="lazy"
+                        >
+
+                        <span class="vehicle-category">RALLY DNA</span>
+
+                        <button class="favorite-button" aria-label="Add to favorites">
+                            <i data-lucide="heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="vehicle-details">
+
+                        <div class="vehicle-brand">SUBARU</div>
+
+                        <h3>WRX STI</h3>
+
+                        <p class="vehicle-subtitle">Built for the unforgiving.</p>
+
+                        <div class="vehicle-specs">
+                            <span>2015</span>
+                            <span>EJ25</span>
+                            <span>AWD</span>
+                        </div>
+
+                        <div class="vehicle-card-footer">
+
+                            <div>
+                                <strong>305</strong>
+                                <span>HP</span>
+                            </div>
+
+                            <button class="details-button"
+                                data-vehicle="2">
+                                DETAILS <i data-lucide="arrow-up-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CAR 3 -->
+                <article class="vehicle-card"
+                    data-brand="Nissan"
+                    data-category="Sports"
+                    data-drive="AWD"
+                    data-name="Nissan GT-R R35"
+                    data-year="2017"
+                    data-hp="565"
+                    data-engine="VR38DETT">
+
+                    <div class="vehicle-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=85"
+                            alt="Nissan sports car"
+                            loading="lazy"
+                        >
+
+                        <span class="vehicle-category">JAPANESE ICON</span>
+
+                        <button class="favorite-button" aria-label="Add to favorites">
+                            <i data-lucide="heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="vehicle-details">
+
+                        <div class="vehicle-brand">NISSAN</div>
+
+                        <h3>GT-R R35</h3>
+
+                        <p class="vehicle-subtitle">Godzilla unleashed.</p>
+
+                        <div class="vehicle-specs">
+                            <span>2017</span>
+                            <span>VR38DETT</span>
+                            <span>AWD</span>
+                        </div>
+
+                        <div class="vehicle-card-footer">
+
+                            <div>
+                                <strong>565</strong>
+                                <span>HP</span>
+                            </div>
+
+                            <button class="details-button"
+                                data-vehicle="3">
+                                DETAILS <i data-lucide="arrow-up-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CAR 4 -->
+                <article class="vehicle-card"
+                    data-brand="Toyota"
+                    data-category="Sports"
+                    data-drive="RWD"
+                    data-name="Toyota GR Supra"
+                    data-year="2021"
+                    data-hp="382"
+                    data-engine="B58">
+
+                    <div class="vehicle-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=900&q=85"
+                            alt="Toyota sports car"
+                            loading="lazy"
+                        >
+
+                        <span class="vehicle-category">SPORTS ICON</span>
+
+                        <button class="favorite-button" aria-label="Add to favorites">
+                            <i data-lucide="heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="vehicle-details">
+
+                        <div class="vehicle-brand">TOYOTA</div>
+
+                        <h3>GR Supra</h3>
+
+                        <p class="vehicle-subtitle">Precision meets adrenaline.</p>
+
+                        <div class="vehicle-specs">
+                            <span>2021</span>
+                            <span>B58</span>
+                            <span>RWD</span>
+                        </div>
+
+                        <div class="vehicle-card-footer">
+
+                            <div>
+                                <strong>382</strong>
+                                <span>HP</span>
+                            </div>
+
+                            <button class="details-button"
+                                data-vehicle="4">
+                                DETAILS <i data-lucide="arrow-up-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CAR 5 -->
+                <article class="vehicle-card"
+                    data-brand="Honda"
+                    data-category="JDM"
+                    data-drive="FWD"
+                    data-name="Honda Civic Type R"
+                    data-year="2023"
+                    data-hp="315"
+                    data-engine="K20C1">
+
+                    <div class="vehicle-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1606611013016-969c19ba27bb?auto=format&fit=crop&w=900&q=85"
+                            alt="Honda performance car"
+                            loading="lazy"
+                        >
+
+                        <span class="vehicle-category">TYPE R DNA</span>
+
+                        <button class="favorite-button" aria-label="Add to favorites">
+                            <i data-lucide="heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="vehicle-details">
+
+                        <div class="vehicle-brand">HONDA</div>
+
+                        <h3>Civic Type R</h3>
+
+                        <p class="vehicle-subtitle">Precision in every corner.</p>
+
+                        <div class="vehicle-specs">
+                            <span>2023</span>
+                            <span>K20C1</span>
+                            <span>FWD</span>
+                        </div>
+
+                        <div class="vehicle-card-footer">
+
+                            <div>
+                                <strong>315</strong>
+                                <span>HP</span>
+                            </div>
+
+                            <button class="details-button"
+                                data-vehicle="5">
+                                DETAILS <i data-lucide="arrow-up-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CAR 6 -->
+                <article class="vehicle-card"
+                    data-brand="Nissan"
+                    data-category="Supercar"
+                    data-drive="RWD"
+                    data-name="Nissan GT-R Nismo"
+                    data-year="2020"
+                    data-hp="600"
+                    data-engine="VR38DETT">
+
+                    <div class="vehicle-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85"
+                            alt="Performance supercar"
+                            loading="lazy"
+                        >
+
+                        <span class="vehicle-category">PERFORMANCE ELITE</span>
+
+                        <button class="favorite-button" aria-label="Add to favorites">
+                            <i data-lucide="heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="vehicle-details">
+
+                        <div class="vehicle-brand">NISSAN</div>
+
+                        <h3>GT-R Nismo</h3>
+
+                        <p class="vehicle-subtitle">Performance without compromise.</p>
+
+                        <div class="vehicle-specs">
+                            <span>2020</span>
+                            <span>VR38DETT</span>
+                            <span>RWD</span>
+                        </div>
+
+                        <div class="vehicle-card-footer">
+
+                            <div>
+                                <strong>600</strong>
+                                <span>HP</span>
+                            </div>
+
+                            <button class="details-button"
+                                data-vehicle="6">
+                                DETAILS <i data-lucide="arrow-up-right"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+            <div class="no-results" id="noResults" hidden>
+                <i data-lucide="search-x"></i>
+                <h3>No vehicles found</h3>
+                <p>Try changing your search or filters.</p>
+                <button id="resetFilters">CLEAR FILTERS</button>
+            </div>
+
+        </section>
+
+
+        <footer class="footer">
+
+            <div class="footer-brand">REVHUB<span>.</span></div>
+
+            <p>BUILT FOR THOSE WHO LIVE AND BREATHE AUTOMOTIVE.</p>
+
+            <span>© 2026 REVHUB</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- VEHICLE DETAILS MODAL -->
+<div class="car-details-modal" id="carDetailsModal" hidden>
+
+    <div class="car-modal-backdrop" data-close-modal></div>
+
+    <div class="car-modal-content">
+
+        <button class="car-modal-close" data-close-modal aria-label="Close">
+            <i data-lucide="x"></i>
+        </button>
+
+        <div class="car-modal-image">
+            <img id="modalImage" src="" alt="Selected vehicle">
+        </div>
+
+        <div class="car-modal-body">
+
+            <span class="section-kicker">VEHICLE PROFILE</span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="modal-spec-grid">
+
+                <div>
+                    <span>YEAR</span>
+                    <strong id="modalYear"></strong>
+                </div>
+
+                <div>
+                    <span>ENGINE</span>
+                    <strong id="modalEngine"></strong>
+                </div>
+
+                <div>
+                    <span>DRIVETRAIN</span>
+                    <strong id="modalDrive"></strong>
+                </div>
+
+                <div>
+                    <span>HORSEPOWER</span>
+                    <strong id="modalHP"></strong>
+                </div>
+
+            </div>
+
+            <button id="modalAddGarage" class="modal-garage-button">
+                <i data-lucide="plus"></i>
+                ADD TO MY GARAGE
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="../js/app.js"></script>
+<script src="../js/explore.js"></script>
+
+</body>
+</html>
