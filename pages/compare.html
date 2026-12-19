@@ -4,23 +4,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Compare Vehicles | REVHUB</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <script src="https://unpkg.com/lucide@latest"></script>
+
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/pages.css">
 </head>
+
 <body>
 
 <div class="app-shell">
 
+    <!-- SIDEBAR -->
     <aside class="sidebar" id="sidebar">
+
         <a href="../index.html" class="brand">
             <div class="brand-symbol">R<span>.</span></div>
+
             <div class="brand-name">
                 <strong>REVHUB</strong>
                 <small>DRIVEN BY PASSION</small>
@@ -28,109 +35,249 @@
         </a>
 
         <div class="nav-label">MAIN MENU</div>
+
         <nav class="navigation">
-            <a href="../index.html" class="nav-item"><i data-lucide="grid-2x2"></i><span>Overview</span></a>
-            <a href="explore.html" class="nav-item"><i data-lucide="car-front"></i><span>Explore Cars</span></a>
-            <a href="compare.html" class="nav-item active"><i data-lucide="arrow-left-right"></i><span>Compare Vehicles</span><span class="nav-indicator"></span></a>
-            <a href="garage.html" class="nav-item"><i data-lucide="warehouse"></i><span>My Garage</span></a>
+
+            <a href="../index.html" class="nav-item">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="explore.html" class="nav-item">
+                <i data-lucide="car-front"></i>
+                <span>Explore Cars</span>
+            </a>
+
+            <a href="compare.html" class="nav-item active">
+                <i data-lucide="git-compare"></i>
+                <span>Compare Vehicles</span>
+                <span class="nav-indicator"></span>
+            </a>
+
+            <a href="garage.html" class="nav-item">
+                <i data-lucide="warehouse"></i>
+                <span>My Garage</span>
+            </a>
+
+            <a href="build-tracker.html" class="nav-item">
+                <i data-lucide="wrench"></i>
+                <span>Build Tracker</span>
+            </a>
+
+            <a href="performance.html" class="nav-item">
+                <i data-lucide="gauge"></i>
+                <span>Performance Lab</span>
+            </a>
+
+            <a href="community.html" class="nav-item">
+                <i data-lucide="users"></i>
+                <span>Community</span>
+            </a>
+
         </nav>
 
-        <div class="nav-label performance-label">PERFORMANCE</div>
-        <nav class="navigation">
-            <a href="performance.html" class="nav-item"><i data-lucide="gauge"></i><span>Performance Lab</span></a>
-            <a href="community.html" class="nav-item"><i data-lucide="users"></i><span>Community</span></a>
-        </nav>
 
+        <!-- SIDEBAR BOTTOM -->
         <div class="sidebar-bottom">
+
             <div class="upgrade-card">
-                <div class="upgrade-icon"><i data-lucide="zap"></i></div>
+
+                <div class="upgrade-icon">
+                    <i data-lucide="zap"></i>
+                </div>
+
                 <h4>Built for enthusiasts.</h4>
+
                 <p>Your automotive world, redefined.</p>
-                <span>EXPLORE REVHUB <i data-lucide="arrow-up-right"></i></span>
+
+                <span>
+                    EXPLORE REVHUB
+                    <i data-lucide="arrow-up-right"></i>
+                </span>
+
             </div>
+
+
             <div class="profile">
+
                 <div class="profile-avatar">RP</div>
+
                 <div class="profile-info">
                     <strong>REVHUB MEMBER</strong>
                     <small>Automotive enthusiast</small>
                 </div>
+
                 <i data-lucide="more-horizontal"></i>
+
             </div>
+
         </div>
+
     </aside>
 
+
+    <!-- MAIN CONTENT -->
     <main class="main-content">
 
+
+        <!-- TOPBAR -->
         <header class="topbar">
-            <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
-            <div class="breadcrumb">WORKSPACE <span>/</span> COMPARE VEHICLES</div>
-            <div class="topbar-right">
-                <div class="system-status"><span class="status-dot"></span>SYSTEM OPERATIONAL</div>
-                <button class="notification-button" aria-label="Notifications"><i data-lucide="bell"></i><span></span></button>
-                <div class="topbar-date" id="currentDate"></div>
+
+            <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="breadcrumb">
+                WORKSPACE <span>/</span> COMPARE VEHICLES
             </div>
+
+            <div class="topbar-right">
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM OPERATIONAL
+                </div>
+
+                <button class="notification-button" aria-label="Notifications">
+                    <i data-lucide="bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="topbar-date" id="currentDate"></div>
+
+            </div>
+
         </header>
 
+
+        <!-- PAGE INTRO -->
         <section class="explore-intro">
+
             <div>
-                <div class="section-kicker"><span></span> PERFORMANCE ANALYSIS</div>
-                <h1>Choose your<br><span>contenders.</span></h1>
-                <p>Put engineering against engineering. Compare the machines that matter.</p>
+
+                <div class="section-kicker">
+                    <span></span>
+                    PERFORMANCE ANALYSIS
+                </div>
+
+                <h1>
+                    Choose your<br>
+                    <span>contenders.</span>
+                </h1>
+
+                <p>
+                    Put engineering against engineering.
+                    Compare the machines that matter.
+                </p>
+
             </div>
+
             <div class="explore-counter">
+
                 <strong>02</strong>
                 <span>VEHICLES TO COMPARE</span>
+
             </div>
+
         </section>
 
+
+        <!-- COMPARISON WORKSPACE -->
         <section class="compare-workspace">
 
+
+            <!-- VEHICLE SELECTORS -->
             <div class="compare-selectors">
 
+
+                <!-- FIRST VEHICLE -->
                 <div class="compare-selector">
+
                     <div class="selector-heading">
                         <span>01 / FIRST CONTENDER</span>
                         <i data-lucide="car-front"></i>
                     </div>
-                    <label for="carOne">Select first vehicle</label>
+
+                    <label for="carOne">
+                        Select first vehicle
+                    </label>
+
                     <select id="carOne"></select>
+
                 </div>
 
-                <div class="versus">VS</div>
 
+                <!-- VERSUS -->
+                <div class="versus">
+                    VS
+                </div>
+
+
+                <!-- SECOND VEHICLE -->
                 <div class="compare-selector">
+
                     <div class="selector-heading">
                         <span>02 / SECOND CONTENDER</span>
                         <i data-lucide="car-front"></i>
                     </div>
-                    <label for="carTwo">Select second vehicle</label>
+
+                    <label for="carTwo">
+                        Select second vehicle
+                    </label>
+
                     <select id="carTwo"></select>
+
                 </div>
 
             </div>
 
+
+            <!-- ACTIONS -->
             <div class="compare-actions">
+
                 <button class="primary-button" id="compareBtn">
                     <i data-lucide="arrow-left-right"></i>
                     COMPARE VEHICLES
                 </button>
-                <button class="compare-reset" id="resetCompare">RESET</button>
+
+                <button class="compare-reset" id="resetCompare">
+                    RESET
+                </button>
+
             </div>
 
+
+            <!-- COMPARISON RESULTS -->
             <div id="comparisonResult" hidden>
 
+
+                <!-- RESULT HEADING -->
                 <div class="comparison-heading">
+
                     <div>
-                        <div class="section-kicker">HEAD-TO-HEAD ANALYSIS</div>
+                        <div class="section-kicker">
+                            HEAD-TO-HEAD ANALYSIS
+                        </div>
+
                         <h2>Performance showdown.</h2>
                     </div>
-                    <span class="comparison-status">COMPARISON READY</span>
+
+                    <span class="comparison-status">
+                        COMPARISON READY
+                    </span>
+
                 </div>
 
+
+                <!-- VEHICLE CARDS -->
                 <div class="comparison-vehicles" id="comparisonVehicles"></div>
 
+
+                <!-- COMPARISON TABLE -->
                 <div class="comparison-table-wrap">
+
                     <table class="comparison-table">
+
                         <thead>
                             <tr>
                                 <th>SPECIFICATION</th>
@@ -138,30 +285,59 @@
                                 <th id="secondColumn">VEHICLE 02</th>
                             </tr>
                         </thead>
+
                         <tbody id="comparisonRows"></tbody>
+
                     </table>
+
                 </div>
 
+
+                <!-- COMPARISON VERDICT -->
                 <div class="comparison-verdict" id="comparisonVerdict"></div>
 
+
+                <!-- PRINT -->
                 <button class="compare-reset" id="printComparison">
-                    <i data-lucide="printer"></i> PRINT COMPARISON
+                    <i data-lucide="printer"></i>
+                    PRINT COMPARISON
                 </button>
 
             </div>
 
         </section>
 
+
+        <!-- FOOTER -->
         <footer class="footer">
-            <div class="footer-brand">REVHUB<span>.</span></div>
-            <p>BUILT FOR THOSE WHO LIVE AND BREATHE AUTOMOTIVE.</p>
+
+            <div class="footer-brand">
+                REVHUB<span>.</span>
+            </div>
+
+            <p>
+                BUILT FOR THOSE WHO LIVE AND BREATHE AUTOMOTIVE.
+            </p>
+
             <span>© 2026 REVHUB</span>
+
         </footer>
 
+
     </main>
+
 </div>
 
+
+<!-- JAVASCRIPT -->
 <script src="../js/app.js"></script>
 <script src="../js/compare.js"></script>
+
+<script>
+    if (window.lucide) {
+        window.lucide.createIcons();
+    }
+</script>
+
 </body>
 </html>

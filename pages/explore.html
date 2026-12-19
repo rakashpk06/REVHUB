@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Explore Cars | REVHUB</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +37,7 @@
         <nav class="navigation">
 
             <a href="../index.html" class="nav-item">
-                <i data-lucide="grid-2x2"></i>
+                <i data-lucide="layout-dashboard"></i>
                 <span>Overview</span>
             </a>
 
@@ -49,7 +48,7 @@
             </a>
 
             <a href="compare.html" class="nav-item">
-                <i data-lucide="arrow-left-right"></i>
+                <i data-lucide="git-compare"></i>
                 <span>Compare Vehicles</span>
             </a>
 
@@ -58,11 +57,10 @@
                 <span>My Garage</span>
             </a>
 
-        </nav>
-
-        <div class="nav-label performance-label">PERFORMANCE</div>
-
-        <nav class="navigation">
+            <a href="build-tracker.html" class="nav-item">
+                <i data-lucide="wrench"></i>
+                <span>Build Tracker</span>
+            </a>
 
             <a href="performance.html" class="nav-item">
                 <i data-lucide="gauge"></i>
@@ -82,12 +80,18 @@
                 <div class="upgrade-icon">
                     <i data-lucide="zap"></i>
                 </div>
+
                 <h4>Built for enthusiasts.</h4>
                 <p>Your automotive world, redefined.</p>
-                <span>EXPLORE REVHUB <i data-lucide="arrow-up-right"></i></span>
+
+                <span>
+                    EXPLORE REVHUB
+                    <i data-lucide="arrow-up-right"></i>
+                </span>
             </div>
 
             <div class="profile">
+
                 <div class="profile-avatar">RP</div>
 
                 <div class="profile-info">
@@ -96,6 +100,7 @@
                 </div>
 
                 <i data-lucide="more-horizontal"></i>
+
             </div>
 
         </div>
@@ -139,12 +144,14 @@
         <section class="explore-intro">
 
             <div>
+
                 <div class="section-kicker">
                     <span></span>
                     THE WORLD OF AUTOMOTIVE
                 </div>
 
-                <h1>Discover your<br>
+                <h1>
+                    Discover your<br>
                     <span>next obsession.</span>
                 </h1>
 
@@ -152,6 +159,7 @@
                     Explore legendary machines, discover engineering
                     excellence and find your next dream car.
                 </p>
+
             </div>
 
             <div class="explore-counter">
@@ -183,7 +191,7 @@
         </section>
 
 
-        <!-- COLLECTION HEADER -->
+        <!-- COLLECTION -->
         <section class="catalogue-section">
 
             <div class="catalogue-heading">
@@ -195,7 +203,8 @@
                 </div>
 
                 <div class="catalogue-label">
-                    <span></span> PERFORMANCE DATABASE
+                    <span></span>
+                    PERFORMANCE DATABASE
                 </div>
 
             </div>
@@ -269,6 +278,7 @@
             <!-- VEHICLE GRID -->
             <div class="vehicle-grid" id="vehicleGrid">
 
+
                 <!-- CAR 1 -->
                 <article class="vehicle-card"
                     data-brand="Mitsubishi"
@@ -316,8 +326,7 @@
                                 <span>HP</span>
                             </div>
 
-                            <button class="details-button"
-                                data-vehicle="1">
+                            <button class="details-button" data-vehicle="1">
                                 DETAILS <i data-lucide="arrow-up-right"></i>
                             </button>
 
@@ -375,8 +384,7 @@
                                 <span>HP</span>
                             </div>
 
-                            <button class="details-button"
-                                data-vehicle="2">
+                            <button class="details-button" data-vehicle="2">
                                 DETAILS <i data-lucide="arrow-up-right"></i>
                             </button>
 
@@ -434,8 +442,7 @@
                                 <span>HP</span>
                             </div>
 
-                            <button class="details-button"
-                                data-vehicle="3">
+                            <button class="details-button" data-vehicle="3">
                                 DETAILS <i data-lucide="arrow-up-right"></i>
                             </button>
 
@@ -493,8 +500,7 @@
                                 <span>HP</span>
                             </div>
 
-                            <button class="details-button"
-                                data-vehicle="4">
+                            <button class="details-button" data-vehicle="4">
                                 DETAILS <i data-lucide="arrow-up-right"></i>
                             </button>
 
@@ -552,8 +558,7 @@
                                 <span>HP</span>
                             </div>
 
-                            <button class="details-button"
-                                data-vehicle="5">
+                            <button class="details-button" data-vehicle="5">
                                 DETAILS <i data-lucide="arrow-up-right"></i>
                             </button>
 
@@ -611,8 +616,7 @@
                                 <span>HP</span>
                             </div>
 
-                            <button class="details-button"
-                                data-vehicle="6">
+                            <button class="details-button" data-vehicle="6">
                                 DETAILS <i data-lucide="arrow-up-right"></i>
                             </button>
 
@@ -627,15 +631,21 @@
 
             <!-- NO RESULTS -->
             <div class="no-results" id="noResults" hidden>
+
                 <i data-lucide="search-x"></i>
+
                 <h3>No vehicles found</h3>
+
                 <p>Try changing your search or filters.</p>
+
                 <button id="resetFilters">CLEAR FILTERS</button>
+
             </div>
 
         </section>
 
 
+        <!-- FOOTER -->
         <footer class="footer">
 
             <div class="footer-brand">REVHUB<span>.</span></div>
@@ -712,6 +722,12 @@
 
 <script src="../js/app.js"></script>
 <script src="../js/explore.js"></script>
+
+<script>
+    if (window.lucide) {
+        window.lucide.createIcons();
+    }
+</script>
 
 </body>
 </html>

@@ -2,135 +2,373 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Garage | REVHUB</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://unpkg.com/lucide@latest"></script>
-<link rel="stylesheet" href="../css/style.css">
-<link rel="stylesheet" href="../css/pages.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Garage | REVHUB</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
 </head>
+
 <body>
+
 <div class="app-shell">
 
-<aside class="sidebar" id="sidebar">
-<a href="../index.html" class="brand">
-<div class="brand-symbol">R<span>.</span></div>
-<div class="brand-name"><strong>REVHUB</strong><small>DRIVEN BY PASSION</small></div>
-</a>
-<div class="nav-label">MAIN MENU</div>
-<nav class="navigation">
-<a href="../index.html" class="nav-item"><i data-lucide="grid-2x2"></i><span>Overview</span></a>
-<a href="explore.html" class="nav-item"><i data-lucide="car-front"></i><span>Explore Cars</span></a>
-<a href="compare.html" class="nav-item"><i data-lucide="arrow-left-right"></i><span>Compare Vehicles</span></a>
-<a href="garage.html" class="nav-item active"><i data-lucide="warehouse"></i><span>My Garage</span><span class="nav-indicator"></span></a>
-</nav>
-<div class="nav-label performance-label">PERFORMANCE</div>
-<nav class="navigation">
-<a href="performance.html" class="nav-item"><i data-lucide="gauge"></i><span>Performance Lab</span></a>
-<a href="community.html" class="nav-item"><i data-lucide="users"></i><span>Community</span></a>
-</nav>
-<div class="sidebar-bottom">
-<div class="upgrade-card">
-<div class="upgrade-icon"><i data-lucide="zap"></i></div>
-<h4>Built for enthusiasts.</h4>
-<p>Your automotive world, redefined.</p>
-<span>EXPLORE REVHUB <i data-lucide="arrow-up-right"></i></span>
-</div>
-<div class="profile">
-<div class="profile-avatar">RP</div>
-<div class="profile-info"><strong>REVHUB MEMBER</strong><small>Automotive enthusiast</small></div>
-<i data-lucide="more-horizontal"></i>
-</div>
-</div>
-</aside>
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
 
-<main class="main-content">
-<header class="topbar">
-<button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
-<div class="breadcrumb">WORKSPACE <span>/</span> MY GARAGE</div>
-<div class="topbar-right">
-<div class="system-status"><span class="status-dot"></span>SYSTEM OPERATIONAL</div>
-<button class="notification-button" aria-label="Notifications"><i data-lucide="bell"></i><span></span></button>
-<div class="topbar-date" id="currentDate"></div>
-</div>
-</header>
+        <a href="../index.html" class="brand">
+            <div class="brand-symbol">R<span>.</span></div>
 
-<section class="explore-intro">
-<div>
-<div class="section-kicker"><span></span> YOUR PERSONAL COLLECTION</div>
-<h1>Your garage.<br><span>Your legacy.</span></h1>
-<p>Every machine has a story. Keep your collection organised in one place.</p>
-</div>
-<button class="primary-button" id="garageAddBtn"><i data-lucide="plus"></i> ADD VEHICLE</button>
-</section>
+            <div class="brand-name">
+                <strong>REVHUB</strong>
+                <small>DRIVEN BY PASSION</small>
+            </div>
+        </a>
 
-<section class="metrics-grid">
-<div class="metric-card">
-<div class="metric-header">TOTAL VEHICLES <i data-lucide="car-front"></i></div>
-<div class="metric-value"><h2 id="garageCount">00</h2></div>
-<div class="metric-footer">Your collection</div>
-</div>
-<div class="metric-card">
-<div class="metric-header">COMBINED POWER <i data-lucide="zap"></i></div>
-<div class="metric-value"><h2 id="garageHP">0</h2><span class="metric-unit">HP</span></div>
-<div class="metric-footer">Total horsepower</div>
-</div>
-<div class="metric-card">
-<div class="metric-header">AVERAGE POWER <i data-lucide="gauge"></i></div>
-<div class="metric-value"><h2 id="garageAverage">0</h2><span class="metric-unit">HP</span></div>
-<div class="metric-footer">Per vehicle</div>
-</div>
-<div class="metric-card">
-<div class="metric-header">COLLECTION STATUS <i data-lucide="shield-check"></i></div>
-<div class="metric-value"><h2 id="garageStatus">ACTIVE</h2></div>
-<div class="metric-footer">Garage management</div>
-</div>
-</section>
+        <div class="nav-label">MAIN MENU</div>
 
-<section class="catalogue-section">
-<div class="catalogue-heading">
-<div>
-<div class="section-kicker">YOUR MACHINES</div>
-<h2>Garage collection.</h2>
-<p>Manage your personal automotive lineup.</p>
-</div>
+        <nav class="navigation">
+
+            <a href="../index.html" class="nav-item">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="explore.html" class="nav-item">
+                <i data-lucide="car-front"></i>
+                <span>Explore Cars</span>
+            </a>
+
+            <a href="compare.html" class="nav-item">
+                <i data-lucide="git-compare"></i>
+                <span>Compare Vehicles</span>
+            </a>
+
+            <a href="garage.html" class="nav-item active">
+                <i data-lucide="warehouse"></i>
+                <span>My Garage</span>
+                <span class="nav-indicator"></span>
+            </a>
+
+            <a href="build-tracker.html" class="nav-item">
+                <i data-lucide="wrench"></i>
+                <span>Build Tracker</span>
+            </a>
+
+            <a href="performance.html" class="nav-item">
+                <i data-lucide="gauge"></i>
+                <span>Performance Lab</span>
+            </a>
+
+            <a href="community.html" class="nav-item">
+                <i data-lucide="users"></i>
+                <span>Community</span>
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <div class="upgrade-icon">
+                    <i data-lucide="zap"></i>
+                </div>
+
+                <h4>Built for enthusiasts.</h4>
+
+                <p>Your automotive world, redefined.</p>
+
+                <span>
+                    EXPLORE REVHUB
+                    <i data-lucide="arrow-up-right"></i>
+                </span>
+
+            </div>
+
+
+            <div class="profile">
+
+                <div class="profile-avatar">RP</div>
+
+                <div class="profile-info">
+                    <strong>REVHUB MEMBER</strong>
+                    <small>Automotive enthusiast</small>
+                </div>
+
+                <i data-lucide="more-horizontal"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div class="breadcrumb">
+                WORKSPACE <span>/</span> MY GARAGE
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM OPERATIONAL
+                </div>
+
+                <button class="notification-button" aria-label="Notifications">
+                    <i data-lucide="bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="topbar-date" id="currentDate"></div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE INTRO -->
+        <section class="explore-intro">
+
+            <div>
+
+                <div class="section-kicker">
+                    <span></span>
+                    YOUR PERSONAL COLLECTION
+                </div>
+
+                <h1>
+                    Your garage.<br>
+                    <span>Your legacy.</span>
+                </h1>
+
+                <p>
+                    Every machine has a story.
+                    Keep your collection organised in one place.
+                </p>
+
+            </div>
+
+            <button class="primary-button" id="garageAddBtn">
+                <i data-lucide="plus"></i>
+                ADD VEHICLE
+            </button>
+
+        </section>
+
+
+        <!-- GARAGE STATISTICS -->
+        <section class="metrics-grid">
+
+            <div class="metric-card">
+
+                <div class="metric-header">
+                    TOTAL VEHICLES
+                    <i data-lucide="car-front"></i>
+                </div>
+
+                <div class="metric-value">
+                    <h2 id="garageCount">00</h2>
+                </div>
+
+                <div class="metric-footer">
+                    Your collection
+                </div>
+
+            </div>
+
+
+            <div class="metric-card">
+
+                <div class="metric-header">
+                    COMBINED POWER
+                    <i data-lucide="zap"></i>
+                </div>
+
+                <div class="metric-value">
+                    <h2 id="garageHP">0</h2>
+                    <span class="metric-unit">HP</span>
+                </div>
+
+                <div class="metric-footer">
+                    Total horsepower
+                </div>
+
+            </div>
+
+
+            <div class="metric-card">
+
+                <div class="metric-header">
+                    AVERAGE POWER
+                    <i data-lucide="gauge"></i>
+                </div>
+
+                <div class="metric-value">
+                    <h2 id="garageAverage">0</h2>
+                    <span class="metric-unit">HP</span>
+                </div>
+
+                <div class="metric-footer">
+                    Per vehicle
+                </div>
+
+            </div>
+
+
+            <div class="metric-card">
+
+                <div class="metric-header">
+                    COLLECTION STATUS
+                    <i data-lucide="shield-check"></i>
+                </div>
+
+                <div class="metric-value">
+                    <h2 id="garageStatus">ACTIVE</h2>
+                </div>
+
+                <div class="metric-footer">
+                    Garage management
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GARAGE COLLECTION -->
+        <section class="catalogue-section">
+
+
+            <!-- SECTION HEADING -->
+            <div class="catalogue-heading">
+
+                <div>
+
+                    <div class="section-kicker">
+                        YOUR MACHINES
+                    </div>
+
+                    <h2>Garage collection.</h2>
+
+                    <p>
+                        Manage your personal automotive lineup.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH AND SORT -->
+            <div class="garage-toolbar">
+
+                <div class="search-box">
+
+                    <i data-lucide="search"></i>
+
+                    <input
+                        id="garageSearch"
+                        type="text"
+                        placeholder="Search your garage..."
+                    >
+
+                </div>
+
+
+                <select id="garageSort" aria-label="Sort garage">
+
+                    <option value="default">Recently added</option>
+
+                    <option value="hp">Highest horsepower</option>
+
+                    <option value="year">Newest model</option>
+
+                    <option value="name">Name A–Z</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- VEHICLE COLLECTION -->
+            <div class="managed-garage-grid" id="managedGarage"></div>
+
+
+            <!-- EMPTY GARAGE -->
+            <div class="garage-empty" id="garageEmpty" hidden>
+
+                <i data-lucide="warehouse"></i>
+
+                <h3>Your garage is waiting.</h3>
+
+                <p>
+                    Add your first vehicle to start building your collection.
+                </p>
+
+                <button class="primary-button" id="emptyAddBtn">
+                    <i data-lucide="plus"></i>
+                    ADD FIRST VEHICLE
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="footer-brand">
+                REVHUB<span>.</span>
+            </div>
+
+            <p>
+                BUILT FOR THOSE WHO LIVE AND BREATHE AUTOMOTIVE.
+            </p>
+
+            <span>© 2026 REVHUB</span>
+
+        </footer>
+
+
+    </main>
+
 </div>
 
-<div class="garage-toolbar">
-<div class="search-box">
-<i data-lucide="search"></i>
-<input id="garageSearch" type="text" placeholder="Search your garage...">
-</div>
-<select id="garageSort" aria-label="Sort garage">
-<option value="default">Recently added</option>
-<option value="hp">Highest horsepower</option>
-<option value="year">Newest model</option>
-<option value="name">Name A–Z</option>
-</select>
-</div>
 
-<div class="managed-garage-grid" id="managedGarage"></div>
-
-<div class="garage-empty" id="garageEmpty" hidden>
-<i data-lucide="warehouse"></i>
-<h3>Your garage is waiting.</h3>
-<p>Add your first vehicle to start building your collection.</p>
-<button class="primary-button" id="emptyAddBtn"><i data-lucide="plus"></i> ADD FIRST VEHICLE</button>
-</div>
-</section>
-
-<footer class="footer">
-<div class="footer-brand">REVHUB<span>.</span></div>
-<p>BUILT FOR THOSE WHO LIVE AND BREATHE AUTOMOTIVE.</p>
-<span>© 2026 REVHUB</span>
-</footer>
-</main>
-</div>
-
+<!-- JAVASCRIPT -->
 <script src="../js/app.js"></script>
 <script src="../js/garage.js"></script>
+
+<script>
+    if (window.lucide) {
+        window.lucide.createIcons();
+    }
+</script>
+
 </body>
 </html>

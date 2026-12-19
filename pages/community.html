@@ -28,10 +28,7 @@
 <a href="explore.html" class="nav-item"><i data-lucide="car-front"></i><span>Explore Cars</span></a>
 <a href="compare.html" class="nav-item"><i data-lucide="arrow-left-right"></i><span>Compare Vehicles</span></a>
 <a href="garage.html" class="nav-item"><i data-lucide="warehouse"></i><span>My Garage</span></a>
-</nav>
-
-<div class="nav-label performance-label">PERFORMANCE</div>
-<nav class="navigation">
+<a href="build-tracker.html" class="nav-item"><i data-lucide="wrench"></i><span>Build Tracker</span></a>
 <a href="performance.html" class="nav-item"><i data-lucide="gauge"></i><span>Performance Lab</span></a>
 <a href="community.html" class="nav-item active"><i data-lucide="users"></i><span>Community</span><span class="nav-indicator"></span></a>
 </nav>
@@ -79,7 +76,6 @@
 
 <div class="community-main">
 
-<!-- CREATE POST -->
 <div class="create-post-panel">
 <div class="community-user-avatar">RP</div>
 <button id="openPostModal" class="create-post-trigger">
@@ -87,7 +83,6 @@ Share something with the community...
 </button>
 </div>
 
-<!-- CATEGORY FILTER -->
 <div class="community-categories">
 <button class="community-category active" data-filter="All">All posts</button>
 <button class="community-category" data-filter="Builds">Builds</button>
@@ -95,7 +90,6 @@ Share something with the community...
 <button class="community-category" data-filter="Discussion">Discussion</button>
 </div>
 
-<!-- POSTS -->
 <div id="communityFeed" class="community-feed"></div>
 
 <div id="communityEmpty" class="community-empty" hidden>
@@ -106,7 +100,6 @@ Share something with the community...
 
 </div>
 
-<!-- RIGHT PANEL -->
 <aside class="community-sidebar">
 
 <div class="community-side-panel">
@@ -146,7 +139,6 @@ Share something with the community...
 </main>
 </div>
 
-<!-- CREATE POST MODAL -->
 <div class="post-modal" id="postModal" hidden>
 <div class="post-modal-backdrop" data-close-post></div>
 
@@ -178,5 +170,8 @@ Share something with the community...
 
 <script src="../js/app.js"></script>
 <script src="../js/community.js"></script>
+<script>
+if (window.lucide) lucide.createIcons();
+</script>
 </body>
 </html>

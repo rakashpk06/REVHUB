@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Tracker | REVHUB</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<div class="sidebar" id="sidebar">
+    <div class="brand">
+        <h2>REV<span>HUB</span></h2>
+        <small>DRIVEN BY PASSION</small>
+    </div>
+
+    <div class="nav-section">
+        <p class="nav-label">WORKSPACE</p>
+        <a href="../index.html" class="nav-item"><i data-lucide="layout-dashboard"></i> Overview</a>
+        <a href="explore.html" class="nav-item"><i data-lucide="car-front"></i> Explore Cars</a>
+        <a href="compare.html" class="nav-item"><i data-lucide="git-compare"></i> Compare Vehicles</a>
+        <a href="garage.html" class="nav-item"><i data-lucide="warehouse"></i> My Garage</a>
+        <a href="build-tracker.html" class="nav-item active"><i data-lucide="wrench"></i> Build Tracker</a>
+        <a href="performance.html" class="nav-item"><i data-lucide="gauge"></i> Performance Lab</a>
+        <a href="community.html" class="nav-item"><i data-lucide="users"></i> Community</a>
+    </div>
+
+    <div class="sidebar-bottom">
+        <p>REVHUB v1.0</p>
+        <small>Built for automotive enthusiasts.</small>
+    </div>
+</div>
+
+<main class="main-content">
+    <header class="topbar">
+        <button class="mobile-menu" id="menuToggle"><i data-lucide="menu"></i></button>
+        <div>
+            <span class="breadcrumb">WORKSPACE / BUILD TRACKER</span>
+            <h3>Build Tracker</h3>
+        </div>
+        <div class="topbar-right">
+            <span class="status-dot"></span>
+            <span>Personal Garage</span>
+        </div>
+    </header>
+
+    <section class="build-intro">
+        <div>
+            <span class="eyebrow">YOUR PROJECT. YOUR BUILD.</span>
+            <h1>Build something <span>legendary.</span></h1>
+            <p>Track every upgrade, manage your investment and document your vehicle's journey.</p>
+        </div>
+        <button class="primary-btn" id="addBuildBtn">
+            <i data-lucide="plus"></i> Add Modification
+        </button>
+    </section>
+
+    <section class="build-stats">
+        <div class="build-stat">
+            <span>TOTAL MODIFICATIONS</span>
+            <h2 id="totalMods">0</h2>
+            <small>Recorded upgrades</small>
+        </div>
+        <div class="build-stat">
+            <span>TOTAL INVESTMENT</span>
+            <h2 id="totalInvestment">LKR 0</h2>
+            <small>Across all builds</small>
+        </div>
+        <div class="build-stat">
+            <span>COMPLETED UPGRADES</span>
+            <h2 id="completedMods">0</h2>
+            <small>Successfully installed</small>
+        </div>
+        <div class="build-stat">
+            <span>PLANNED UPGRADES</span>
+            <h2 id="plannedMods">0</h2>
+            <small>Waiting to be installed</small>
+        </div>
+    </section>
+
+    <section class="build-content">
+        <div class="build-section-heading">
+            <div>
+                <span class="eyebrow">PROJECT MANAGEMENT</span>
+                <h2>Your modifications</h2>
+            </div>
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Engine">Engine</option>
+                <option value="Turbo & Intake">Turbo & Intake</option>
+                <option value="Suspension">Suspension</option>
+                <option value="Brakes">Brakes</option>
+                <option value="Exterior">Exterior</option>
+                <option value="Interior">Interior</option>
+                <option value="Exhaust">Exhaust</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <div id="buildList" class="build-list"></div>
+
+        <div id="emptyBuild" class="empty-build" hidden>
+            <i data-lucide="wrench"></i>
+            <h3>No modifications yet</h3>
+            <p>Start documenting your first upgrade.</p>
+            <button class="primary-btn" id="emptyAddBtn">Add your first modification</button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 REVHUB. DRIVEN BY PASSION.</p>
+    </footer>
+</main>
+
+<div class="build-modal" id="buildModal">
+    <div class="build-modal-card">
+        <div class="modal-heading">
+            <div>
+                <span class="eyebrow">PROJECT RECORD</span>
+                <h2 id="modalTitle">Add Modification</h2>
+            </div>
+            <button id="closeBuildModal" class="modal-close"><i data-lucide="x"></i></button>
+        </div>
+
+        <form id="buildForm">
+            <input type="hidden" id="editBuildId">
+
+            <label>Vehicle name</label>
+            <input type="text" id="vehicleName" placeholder="e.g. Mitsubishi Evo IX MR" required>
+
+            <label>Modification name</label>
+            <input type="text" id="modName" placeholder="e.g. Performance exhaust system" required>
+
+            <label>Category</label>
+            <select id="modCategory" required>
+                <option value="Engine">Engine</option>
+                <option value="Turbo & Intake">Turbo & Intake</option>
+                <option value="Suspension">Suspension</option>
+                <option value="Brakes">Brakes</option>
+                <option value="Exterior">Exterior</option>
+                <option value="Interior">Interior</option>
+                <option value="Exhaust">Exhaust</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Estimated / Actual cost (LKR)</label>
+            <input type="number" id="modCost" min="0" step="1" placeholder="Enter amount" required>
+
+            <label>Status</label>
+            <select id="modStatus">
+                <option value="Planned">Planned</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <label>Notes</label>
+            <textarea id="modNotes" rows="3" placeholder="Brand, specifications, workshop details..."></textarea>
+
+            <button type="submit" class="primary-btn form-submit">Save Modification</button>
+        </form>
+    </div>
+</div>
+
+<script src="../js/app.js"></script>
+<script src="../js/build-tracker.js"></script>
+</body>
+</html>

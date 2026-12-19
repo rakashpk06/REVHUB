@@ -4,18 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="REVHUB - Automotive Intelligence Platform">
 
     <title>REVHUB — Automotive Intelligence</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <script src="https://unpkg.com/lucide@latest"></script>
-
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -37,44 +34,39 @@
         <div class="nav-label">MAIN MENU</div>
 
         <nav class="navigation">
+            <div class="nav-section">
 
-            <a href="index.html" class="nav-item active">
-                <i data-lucide="grid-2x2"></i>
-                <span>Overview</span>
-                <span class="nav-indicator"></span>
-            </a>
+                <p class="nav-label">WORKSPACE</p>
 
-            <a href="pages/explore.html" class="nav-item">
-                <i data-lucide="car-front"></i>
-                <span>Explore Cars</span>
-            </a>
+                <a href="index.html" class="nav-item active">
+                    <i data-lucide="layout-dashboard"></i> Overview
+                </a>
 
-            <a href="pages/compare.html" class="nav-item">
-                <i data-lucide="arrow-left-right"></i>
-                <span>Compare Vehicles</span>
-            </a>
+                <a href="pages/explore.html" class="nav-item">
+                    <i data-lucide="car-front"></i> Explore Cars
+                </a>
 
-            <a href="pages/garage.html" class="nav-item">
-                <i data-lucide="warehouse"></i>
-                <span>My Garage</span>
-            </a>
+                <a href="pages/compare.html" class="nav-item">
+                    <i data-lucide="git-compare"></i> Compare Vehicles
+                </a>
 
-        </nav>
+                <a href="pages/garage.html" class="nav-item">
+                    <i data-lucide="warehouse"></i> My Garage
+                </a>
 
-        <div class="nav-label performance-label">PERFORMANCE</div>
+                <a href="pages/build-tracker.html" class="nav-item">
+                    <i data-lucide="wrench"></i> Build Tracker
+                </a>
 
-        <nav class="navigation">
+                <a href="pages/performance.html" class="nav-item">
+                    <i data-lucide="gauge"></i> Performance Lab
+                </a>
 
-            <a href="pages/performance.html" class="nav-item">
-                <i data-lucide="gauge"></i>
-                <span>Performance Lab</span>
-            </a>
+                <a href="pages/community.html" class="nav-item">
+                    <i data-lucide="users"></i> Community
+                </a>
 
-            <a href="pages/community.html" class="nav-item">
-                <i data-lucide="users"></i>
-                <span>Community</span>
-            </a>
-
+            </div>
         </nav>
 
         <div class="sidebar-bottom">
@@ -83,13 +75,17 @@
                 <div class="upgrade-icon">
                     <i data-lucide="zap"></i>
                 </div>
+
                 <h4>Built for enthusiasts.</h4>
                 <p>Your automotive world, redefined.</p>
-                <span>EXPLORE REVHUB <i data-lucide="arrow-up-right"></i></span>
+
+                <span>
+                    EXPLORE REVHUB
+                    <i data-lucide="arrow-up-right"></i>
+                </span>
             </div>
 
             <div class="profile">
-
                 <div class="profile-avatar">RP</div>
 
                 <div class="profile-info">
@@ -98,7 +94,6 @@
                 </div>
 
                 <i data-lucide="more-horizontal"></i>
-
             </div>
 
         </div>
@@ -106,7 +101,7 @@
     </aside>
 
 
-    <!-- MAIN -->
+    <!-- MAIN CONTENT -->
     <main class="main-content">
 
         <!-- TOPBAR -->
@@ -148,7 +143,8 @@
                     YOUR AUTOMOTIVE COMMAND CENTER
                 </div>
 
-                <h1>Welcome to your<br>
+                <h1>
+                    Welcome to your<br>
                     <span>automotive world.</span>
                 </h1>
 
@@ -280,11 +276,13 @@
                 <div class="hero-shade"></div>
 
                 <div class="hero-top">
+
                     <span class="hero-tag">
                         <span></span> EDITOR'S PICK
                     </span>
 
                     <span class="hero-number">01 / 06</span>
+
                 </div>
 
                 <div class="hero-content">
@@ -356,7 +354,8 @@
                     </div>
 
                     <a href="pages/garage.html" class="text-link">
-                        VIEW ALL <i data-lucide="arrow-up-right"></i>
+                        VIEW ALL
+                        <i data-lucide="arrow-up-right"></i>
                     </a>
 
                 </div>
@@ -441,10 +440,12 @@
             <div class="content-panel activity-panel">
 
                 <div class="panel-heading">
+
                     <div>
                         <div class="section-kicker">WHAT'S HAPPENING</div>
                         <h2>Recent activity.</h2>
                     </div>
+
                 </div>
 
 
@@ -519,6 +520,11 @@
 </div>
 
 <script src="js/app.js"></script>
+<script>
+    if (window.lucide) {
+        window.lucide.createIcons();
+    }
+</script>
 
 </body>
 </html>
