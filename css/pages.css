@@ -967,3 +967,193 @@
         color: black;
     }
 }
+
+
+
+/* MY GARAGE */
+
+.garage-toolbar {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.garage-toolbar .search-box {
+    max-width: 450px;
+}
+
+.garage-toolbar select {
+    padding: 0 15px;
+    min-width: 160px;
+    background: #0e1013;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+.managed-garage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.managed-car {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .25s;
+}
+
+.managed-car:hover {
+    border-color: #684032;
+    transform: translateY(-3px);
+}
+
+.managed-car-top {
+    height: 135px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    background: linear-gradient(135deg,#22252a,#111316);
+    color: var(--accent);
+}
+
+.managed-car-top i {
+    width: 55px;
+    height: 55px;
+    stroke-width: 1;
+}
+
+.managed-car-top span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: #ddd;
+    background: #17191dcc;
+    padding: 7px;
+}
+
+.managed-car-body {
+    padding: 18px;
+}
+
+.managed-car-body h3 {
+    font-family: var(--font-display);
+    font-size: 15px;
+}
+
+.managed-car-body p {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+.managed-car-specs {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin: 16px 0;
+}
+
+.managed-car-specs span {
+    padding: 6px 8px;
+    border-radius: 3px;
+    background: var(--surface-3);
+    color: #bbb;
+    font-size: 8px;
+}
+
+.managed-car-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 13px;
+    border-top: 1px solid var(--border);
+}
+
+.managed-car-footer strong {
+    font-family: var(--font-display);
+    font-size: 20px;
+}
+
+.managed-car-footer small {
+    color: var(--accent);
+    font-size: 9px;
+}
+
+.garage-card-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.garage-card-actions button {
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--muted);
+}
+
+.garage-card-actions button:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.garage-card-actions i {
+    width: 14px;
+}
+
+.garage-empty {
+    padding: 55px 15px;
+    text-align: center;
+    border: 1px dashed var(--border-light);
+    border-radius: 8px;
+}
+
+.garage-empty[hidden] {
+    display: none;
+}
+
+.garage-empty > i {
+    color: var(--accent);
+    width: 35px;
+    height: 35px;
+    margin-bottom: 14px;
+}
+
+.garage-empty h3 {
+    font-family: var(--font-display);
+}
+
+.garage-empty p {
+    color: var(--muted);
+    font-size: 11px;
+    margin: 9px 0 20px;
+}
+
+@media(max-width:1100px) {
+    .managed-garage-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(max-width:550px) {
+    .managed-garage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .garage-toolbar {
+        flex-direction: column;
+    }
+
+    .garage-toolbar select {
+        min-height: 39px;
+    }
+}

@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Performance Lab | REVHUB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<div class="app-shell">
+
+<aside class="sidebar" id="sidebar">
+<a href="../index.html" class="brand">
+<div class="brand-symbol">R<span>.</span></div>
+<div class="brand-name"><strong>REVHUB</strong><small>DRIVEN BY PASSION</small></div>
+</a>
+<div class="nav-label">MAIN MENU</div>
+<nav class="navigation">
+<a href="../index.html" class="nav-item"><i data-lucide="grid-2x2"></i><span>Overview</span></a>
+<a href="explore.html" class="nav-item"><i data-lucide="car-front"></i><span>Explore Cars</span></a>
+<a href="compare.html" class="nav-item"><i data-lucide="arrow-left-right"></i><span>Compare Vehicles</span></a>
+<a href="garage.html" class="nav-item"><i data-lucide="warehouse"></i><span>My Garage</span></a>
+</nav>
+<div class="nav-label performance-label">PERFORMANCE</div>
+<nav class="navigation">
+<a href="performance.html" class="nav-item active"><i data-lucide="gauge"></i><span>Performance Lab</span><span class="nav-indicator"></span></a>
+<a href="community.html" class="nav-item"><i data-lucide="users"></i><span>Community</span></a>
+</nav>
+<div class="sidebar-bottom">
+<div class="upgrade-card">
+<div class="upgrade-icon"><i data-lucide="zap"></i></div>
+<h4>Built for enthusiasts.</h4>
+<p>Your automotive world, redefined.</p>
+<span>EXPLORE REVHUB <i data-lucide="arrow-up-right"></i></span>
+</div>
+<div class="profile">
+<div class="profile-avatar">RP</div>
+<div class="profile-info"><strong>REVHUB MEMBER</strong><small>Automotive enthusiast</small></div>
+<i data-lucide="more-horizontal"></i>
+</div>
+</div>
+</aside>
+
+<main class="main-content">
+<header class="topbar">
+<button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation"><i data-lucide="menu"></i></button>
+<div class="breadcrumb">WORKSPACE <span>/</span> PERFORMANCE LAB</div>
+<div class="topbar-right">
+<div class="system-status"><span class="status-dot"></span>SYSTEM OPERATIONAL</div>
+<button class="notification-button" aria-label="Notifications"><i data-lucide="bell"></i><span></span></button>
+<div class="topbar-date" id="currentDate"></div>
+</div>
+</header>
+
+<section class="explore-intro">
+<div>
+<div class="section-kicker"><span></span> ENGINEERING & PERFORMANCE</div>
+<h1>Numbers don't lie.<br><span>Performance speaks.</span></h1>
+<p>Explore the relationship between power, weight and performance.</p>
+</div>
+<div class="explore-counter">
+<strong>LAB 001</strong>
+<span>PERFORMANCE ANALYSIS</span>
+</div>
+</section>
+
+<section class="performance-layout">
+
+<div class="performance-input-panel">
+<div class="section-kicker">CONFIGURATION</div>
+<h2>Vehicle parameters.</h2>
+<p>Enter your vehicle's specifications to calculate its performance profile.</p>
+
+<form id="performanceForm">
+
+<label for="perfCar">Vehicle name</label>
+<input id="perfCar" type="text" value="Mitsubishi Evo IX MR" placeholder="Vehicle name">
+
+<label for="perfHP">Engine power (HP)</label>
+<input id="perfHP" type="number" min="1" max="10000" value="320" required>
+
+<label for="perfTorque">Torque (Nm)</label>
+<input id="perfTorque" type="number" min="1" max="10000" value="400" required>
+
+<label for="perfWeight">Vehicle weight (kg)</label>
+<input id="perfWeight" type="number" min="100" max="10000" value="1450" required>
+
+<label for="perfDrive">Drivetrain</label>
+<select id="perfDrive">
+<option value="AWD">AWD</option>
+<option value="RWD">RWD</option>
+<option value="FWD">FWD</option>
+</select>
+
+<button class="primary-button performance-calculate" type="submit">
+<i data-lucide="calculator"></i> CALCULATE PERFORMANCE
+</button>
+
+</form>
+</div>
+
+<div class="performance-results">
+<div class="section-kicker">PERFORMANCE OUTPUT</div>
+<h2 id="performanceVehicle">Your results.</h2>
+
+<div class="performance-result-grid">
+
+<div class="performance-result-card">
+<span>POWER TO WEIGHT</span>
+<h3 id="powerWeight">--</h3>
+<p>HP / tonne</p>
+</div>
+
+<div class="performance-result-card">
+<span>ESTIMATED 0–100</span>
+<h3 id="zeroToHundred">--</h3>
+<p>Seconds</p>
+</div>
+
+<div class="performance-result-card">
+<span>ESTIMATED QUARTER MILE</span>
+<h3 id="quarterMile">--</h3>
+<p>Seconds</p>
+</div>
+
+<div class="performance-result-card">
+<span>TORQUE TO WEIGHT</span>
+<h3 id="torqueWeight">--</h3>
+<p>Nm / tonne</p>
+</div>
+
+</div>
+
+<div class="performance-rating">
+<div>
+<span>PERFORMANCE CLASSIFICATION</span>
+<h3 id="performanceClass">AWAITING DATA</h3>
+</div>
+<i data-lucide="activity"></i>
+</div>
+
+<div class="performance-disclaimer">
+<i data-lucide="info"></i>
+<p>These are simplified theoretical estimates, not measured results. Actual performance depends on traction, gearing, power delivery, aerodynamics, weather and driver conditions.</p>
+</div>
+
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-brand">REVHUB<span>.</span></div>
+<p>BUILT FOR THOSE WHO LIVE AND BREATHE AUTOMOTIVE.</p>
+<span>© 2026 REVHUB</span>
+</footer>
+</main>
+</div>
+
+<script src="../js/app.js"></script>
+<script src="../js/performance.js"></script>
+</body>
+</html>
