@@ -1157,3 +1157,368 @@
         min-height: 39px;
     }
 }
+
+
+
+/* =====================================
+   REVHUB COMMUNITY
+===================================== */
+
+.community-layout {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 260px;
+    gap: 20px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.community-main {
+    min-width: 0;
+}
+
+.create-post-panel {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.community-user-avatar,
+.community-avatar {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    background: #333941;
+    border: 1px solid #484e56;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.create-post-trigger {
+    flex: 1;
+    text-align: left;
+    padding: 13px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.create-post-trigger:hover {
+    border-color: var(--accent);
+}
+
+.community-categories {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    margin: 25px 0 18px;
+}
+
+.community-category {
+    flex-shrink: 0;
+    padding: 8px 0;
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.community-category.active,
+.community-category:hover {
+    color: var(--accent);
+}
+
+.community-post {
+    padding: 20px;
+    margin-bottom: 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.community-post-header {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.community-post-user {
+    flex: 1;
+}
+
+.community-post-user strong {
+    display: block;
+    font-size: 10px;
+}
+
+.community-post-user span {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    margin-top: 5px;
+}
+
+.community-post-tag {
+    padding: 6px 9px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 3px;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+.community-post h3 {
+    font-family: var(--font-display);
+    font-size: 18px;
+    margin-top: 19px;
+}
+
+.community-post > p {
+    color: #a5a8ae;
+    font-size: 11px;
+    line-height: 1.8;
+    margin-top: 9px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.community-post-footer {
+    display: flex;
+    gap: 18px;
+    padding-top: 17px;
+    margin-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.community-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.community-action:hover,
+.community-action.liked {
+    color: var(--accent);
+}
+
+.community-action i {
+    width: 15px;
+}
+
+.community-action.delete-post {
+    margin-left: auto;
+}
+
+.community-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.community-side-panel {
+    padding: 19px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.community-side-panel h3 {
+    font-family: var(--font-display);
+    font-size: 18px;
+    margin: 13px 0 8px;
+}
+
+.community-side-panel > p {
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.community-side-stat {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    padding-top: 15px;
+    margin-top: 15px;
+    border-top: 1px solid var(--border);
+    color: var(--accent);
+    font-size: 9px;
+}
+
+.community-side-stat i {
+    width: 16px;
+}
+
+.topic-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.topic-list button {
+    text-align: left;
+    background: none;
+    border: none;
+    color: #b4b7bd;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.topic-list button:hover {
+    color: var(--accent);
+}
+
+.community-empty {
+    text-align: center;
+    padding: 45px 15px;
+    border: 1px dashed var(--border-light);
+    border-radius: 8px;
+}
+
+.community-empty[hidden] {
+    display: none;
+}
+
+.community-empty i {
+    width: 30px;
+    height: 30px;
+    color: var(--accent);
+}
+
+.community-empty h3 {
+    margin-top: 12px;
+    font-family: var(--font-display);
+}
+
+.community-empty p {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+/* POST MODAL */
+
+.post-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.post-modal[hidden] {
+    display: none;
+}
+
+.post-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.85);
+    backdrop-filter: blur(7px);
+}
+
+.post-modal-content {
+    position: relative;
+    width: min(100%,500px);
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 9px;
+}
+
+.post-modal-close {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.post-modal-content h2 {
+    font-family: var(--font-display);
+    font-size: 25px;
+    margin: 12px 0 20px;
+}
+
+.post-modal-content label {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin: 16px 0 8px;
+}
+
+.post-modal-content input,
+.post-modal-content select,
+.post-modal-content textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #0e1013;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    outline: none;
+    font: 11px var(--font-main);
+    resize: vertical;
+}
+
+.post-modal-content input:focus,
+.post-modal-content select:focus,
+.post-modal-content textarea:focus {
+    border-color: var(--accent);
+}
+
+.post-modal-content .primary-button {
+    width: 100%;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+@media(max-width:950px) {
+    .community-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .community-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:550px) {
+    .community-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .community-post {
+        padding: 15px;
+    }
+
+    .community-post h3 {
+        font-size: 16px;
+    }
+}
